@@ -1,0 +1,10 @@
+services:
+  apibooks-api:
+    build:
+      context: .
+      dockerfile: src/APIBooks.Api/Dockerfile
+    container_name: apibooks-api
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development

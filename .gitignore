@@ -1,0 +1,31 @@
+## Build output
+bin/
+obj/
+TestResults/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## .NET
+*.DotSettings.user
+*.nupkg
+
+## Logs
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Docker
+docker-compose.override.yml

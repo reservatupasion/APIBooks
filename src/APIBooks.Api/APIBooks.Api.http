@@ -1,0 +1,6 @@
+@APIBooks.Api_HostAddress = http://localhost:5036
+
+GET {{APIBooks.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
