@@ -121,6 +121,15 @@ dotnet run --project src/APIBooks.Api
 dotnet test --project tests/APIBooks.Api.Tests/APIBooks.Api.Tests.csproj
 ```
 
+## Deploy to Azure App Service with GitHub Actions
+
+The workflow in `.github/workflows/deploy.yml` uploads the build output as `.net-app` and then deploys it to Azure.
+
+Set these repository values in GitHub:
+
+- `AZURE_WEBAPP_NAME` repository variable
+- `AZURE_WEBAPP_PUBLISH_PROFILE` repository secret
+
 ## Future improvements
 
 - Replace InMemory storage with SQL Server 2022 or PostgreSQL(I like this DB).
